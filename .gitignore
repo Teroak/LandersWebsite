@@ -1,0 +1,20 @@
+# Temp/test files
+test_firebase.php
+generate_products_json.php
+temp_output.html
+
+# Firebase export
+firebase_products.json
+
+# PHP utility scripts
+db_fix.php
+fix_passwords.php
+get_hash.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
