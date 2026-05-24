@@ -160,7 +160,7 @@ $sc = match($order['Order_Status']) {
                 <?php endforeach; ?>
             </div>
             <div class="mt-4 pt-4 border-t border-gray-100 space-y-2 text-sm">
-                <?php if ($order['Vou_Code']): ?>
+                <?php if (!empty($order['Vou_Code'])): ?>
                 <div class="flex justify-between text-green-600">
                     <span>Voucher (<?= htmlspecialchars($order['Vou_Code']) ?>)</span>
                     <span>Applied</span>

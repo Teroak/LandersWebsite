@@ -14,7 +14,7 @@ function assignBranchByAddress($address) {
     $cebuKeywords = ['cebu city', 'cardinal rosales', 'minore park', 'lahug', 'mandaue'];
     foreach ($cebuKeywords as $key) {
         if (strpos($address, $key) !== false) {
-            return 2; // ID for Landers Cebu
+            return 1; // ID for Landers Cebu (Matches Database)
         }
     }
 
@@ -30,11 +30,11 @@ function assignBranchByAddress($address) {
     $manilaKeywords = ['metro manila', 'alabang', 'daang hari', 'las pinas', 'manila'];
     foreach ($manilaKeywords as $key) {
         if (strpos($address, $key) !== false) {
-            return 1; // ID for Landers Alabang
+            return 2; // ID for Landers Alabang (Matches Database)
         }
     }
 
-    // DEFAULT FALLBACK
-    return 1; 
+    // DEFAULT FALLBACK (Alabang)
+    return 2; 
 }
 ?>

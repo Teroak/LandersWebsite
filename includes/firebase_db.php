@@ -177,9 +177,9 @@ class FirebaseDB
                 // Fallback by name if legacy ID is missing
                 if ($branchId === 0) {
                     $name = strtolower($branch['name'] ?? $branch['Branch_Name'] ?? '');
-                    if (strpos($name, 'cebu') !== false) $branchId = 2;
+                    if (strpos($name, 'cebu') !== false) $branchId = 1;
                     elseif (strpos($name, 'davao') !== false) $branchId = 3;
-                    else $branchId = 1;
+                    else $branchId = 2; // Default to Alabang
                 }
             }
         }
