@@ -1,0 +1,37 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      ".read": true,
+      "$uid": {
+        ".read": true,
+        ".write": "auth != null && (auth.uid === $uid || root.child('users').child(auth.uid).child('role').val() === 'Head_Admin')"
+      }
+    },
+    "products": {
+      ".read": true,
+      ".write": true
+    },
+    "branches": {
+      ".read": true,
+      ".write": true
+    },
+    "vouchers": {
+      ".read": true,
+      ".write": "auth != null && root.child('users').child(auth.uid).child('role').val().matches(/^(Head_Admin|Branch_Admin|Admin)$/)"
+    },
+    "orders": {
+      ".read": true,
+      ".write": true
+    },
+    "refunds": {
+      ".read": true,
+      ".write": true
+    },
+    "meta": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
